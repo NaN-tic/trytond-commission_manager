@@ -77,3 +77,28 @@ msgstr "Responsable"
 msgctxt "view:commission.manager:"
 msgid "Responsables"
 msgstr "Responsables"
+
+msgctxt "model:commission.manager,string:"
+msgid "Commission Manager"
+msgstr "Responsables de comisiones"
+
+msgctxt "model:ir.message,text:invalid_formula"
+msgid ""
+"Invalid formula \"%(formula)s\" in commission manager \"%(line)s\" with "
+"exception \"%(exception)s\"."
+msgstr ""
+"La fórmula \"%(formula)s\" del responsable de comisiones \"%(line)s\" no es "
+"válida. Se ha producido el error \"%(exception)s\"."
+
+msgctxt "model:ir.message,text:manager_without_plan"
+msgid "No commission plan assigned for manager \"%(manager)s\""
+msgstr ""
+"El responsable \"%(manager)s\" no tiene ningún plan de comisiones asignado."
+
+msgctxt "model:ir.rule.group,name:rule_group_commission_manager"
+msgid "Commission Manager Rule"
+msgstr "Regla de responsables de comisiones"
+
+msgctxt "view:commission.manager:"
+msgid "Managers"
+msgstr "Responsables"
